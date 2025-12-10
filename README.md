@@ -1,6 +1,6 @@
 # AuthServer Wiki
 
-[AuthSever Repo - secret repo](https://github.com/hoonee-math/boilerplate-authserver)
+[AuthSever Repo - secret repo](https://github.com/hoonee-math/boilerplate-authserver) </br>
 [Wiki 문서로 바로가기](https://github.com/hoonee-math/auth-server-wiki/wiki) </br>
 
 본 문서는 AuthServer 프로젝트의 전체 아키텍처를 기술 스택, 설계 철학(DDD, Hexagonal), 레이어 규칙, 디렉터리 구조 중심으로 정리한 문서입니다.
